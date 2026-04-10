@@ -1,0 +1,15 @@
+rom/*.gba
+rom/*.sav
+rom/*.ss*
+runs/
+results/*.png
+.env
+.env.local
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+.mypy_cache/
+.ruff_cache/
+*.log
